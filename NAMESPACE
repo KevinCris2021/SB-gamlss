@@ -1,12 +1,15 @@
-useDynLib(SBgamlss, .registration=TRUE)
-
+useDynLib(SBgamlss, .registration = TRUE)
 import(stats)
-import(gamlss.dist)
-import(numDeriv)
-
+importFrom(Rcpp, evalCpp)
 export(SB)
 export(dSB)
 export(pSB)
 export(qSB)
 export(rSB)
+export(vcovSB)
+export(summarySB)
+export(inferenciaSB)
 
+export(as_SB)
+S3method(vcov,SBgamlss_fit)
+S3method(summary,SBgamlss_fit)
