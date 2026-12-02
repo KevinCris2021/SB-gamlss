@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.tar.gz
+*.Rcheck/
